@@ -1,0 +1,12 @@
+{
+  "owner": {
+    "username": "chillkingxavier",
+    "email": "chillkingxavier@gmail.com"
+  },
+  "description": "Xavier Domain - Real Books and Comics",
+  "domain": "xavierdomain",
+  "subdomain": "",
+  "records": {
+    "A": ["76.76.21.21"]
+  }
+}
